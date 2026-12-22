@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="34" viewBox="0 0 220 34" role="img" aria-label="Download the Windows x64 installer from GitHub">
+  <title>Download the Windows x64 installer from GitHub</title>
+  <rect width="220" height="34" rx="7" fill="#234bd2"/>
+  <path fill="#191e31" d="M171 0h42q7 0 7 7v20q0 7-7 7H171z"/>
+  <path fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 9v11m-5-5 5 5 5-5M12 21v3h16v-3"/>
+  <g fill="white" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">
+    <text x="99" y="22">Windows installer</text><text x="195" y="22">x64</text>
+  </g>
+</svg>

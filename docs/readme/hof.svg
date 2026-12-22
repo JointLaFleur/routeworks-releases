@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="34" viewBox="0 0 126 34" role="img" aria-label="HOF and IBIS">
+  <title>HOF and IBIS</title>
+  <rect width="126" height="34" rx="7" fill="#ffca48"/>
+  <g stroke="#191e31" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="13" y="8" width="15" height="16" rx="3"/>
+    <path d="M13 12h15m-15 6h15m-12 6v2m9-2v2M16.5 21h.3m7.5 0h.3"/>
+  </g>
+  <text x="77" y="22" text-anchor="middle" fill="#191e31" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold">HOF + IBIS</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="34" viewBox="0 0 144 34" role="img" aria-label="Setup auto-updates">
+  <title>Setup auto-updates</title>
+  <rect width="144" height="34" rx="7" fill="#a6bbff"/>
+  <path d="M13 15a8 8 0 0 1 13.5-3l2 2m-4 0h4v-4M28 19a8 8 0 0 1-13.5 3l-2-2m4 0h-4v4" stroke="#191e31" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="84" y="22" text-anchor="middle" fill="#191e31" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold">Auto-updates</text>
+</svg>

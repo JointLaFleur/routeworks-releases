@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 196" width="1200" height="196" role="img" aria-labelledby="title desc">
+  <title id="title">24 Harbour — Friday night</title>
+  <desc id="desc">Library departs at 00:05, Town Hall departs at 00:13 and Harbour arrives at 00:19.</desc>
+  <defs>
+    <pattern id="grid" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2.35" fill="#fff"/></pattern>
+    <pattern id="dark" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2.35" fill="#352d21"/></pattern>
+    <mask id="dots"><rect width="372" height="78" fill="url(#grid)"/></mask>
+    <g id="stop" fill="#191e31" stroke="#57e2b4" stroke-width="7"><circle r="12"/></g>
+    <path id="letterR" d="M0 0h24v6h-18v12h18v6H12l18 18H18L6 30v12H0zM24 6h6v12h-6z"/>
+  </defs>
+  <rect width="1200" height="196" rx="22" fill="#191e31"/>
+  <g transform="translate(30 35)">
+    <rect width="372" height="78" rx="8" fill="#0d1120"/>
+    <rect x="6" y="6" width="360" height="66" fill="url(#dark)"/>
+    <!-- The front display uses a five-by-seven dot alphabet. -->
+    <g fill="#ffca48" mask="url(#dots)">
+      <g transform="translate(12 18)">
+        <path d="M0 6h6V0h18v6H6v6H0zM24 6h6v12h-6v6h-6v6h-6v6h18v6H0V30h6v-6h6v-6h12z"/>
+        <path transform="translate(36)" d="M18 0h6v24h6v6h-6v12h-6V30H0V18h6v6h12v-12h-6V6h6zM6 12h6v6H6z"/>
+        <path transform="translate(102)" d="M0 0h6v18h18V0h6v42h-6V24H6v18H0z"/>
+        <path transform="translate(138)" fill-rule="evenodd" d="M6 0h18v6h6v36h-6V24H6v18H0V6h6zM6 6v12h18V6z"/>
+        <use xlink:href="#letterR" x="174"/>
+        <path transform="translate(210)" fill-rule="evenodd" d="M0 0h24v6h6v12h-6v6h6v12h-6v6H0zM6 6v12h18V6zM6 24v12h18V24z"/>
+        <path transform="translate(246)" fill-rule="evenodd" d="M6 0h18v6h6v30h-6v6H6v-6H0V6h6zM6 6v30h18V6z"/>
+        <path transform="translate(282)" d="M0 0h6v36h18V0h6v36h-6v6H6v-6H0z"/>
+        <use xlink:href="#letterR" x="318"/>
+      </g>
+    </g>
+  </g>
+  <path d="M125 133a12 12 0 1 0 16 16 14 14 0 0 1-16-16Z" fill="#a6bbff"/>
+  <text x="154" y="151" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="bold" fill="#c6d3ff" letter-spacing="3">FRIDAY NIGHT</text>
+  <path d="M434 32v132" stroke="#404961" stroke-width="2"/>
+  <path d="M549 98h534" stroke="#57e2b4" stroke-width="9"/>
+  <g stroke="#57e2b4" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M676 87l11 11-11 11m267-22 11 11-11 11"/>
+  </g>
+  <use xlink:href="#stop" x="549" y="98"/><use xlink:href="#stop" x="816" y="98"/><use xlink:href="#stop" x="1083" y="98"/>
+  <circle cx="1083" cy="98" r="5" fill="#57e2b4"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="28" text-anchor="middle" font-weight="bold" fill="#fffef9">
+    <text x="549" y="59">Library</text><text x="816" y="59">Town Hall</text><text x="1083" y="59">Harbour</text>
+    <g fill="#c6d3ff" font-size="26" font-family="Consolas, monospace">
+      <text x="549" y="156">00:05</text><text x="816" y="156">00:13</text><text x="1083" y="156">00:19</text>
+    </g>
+  </g>
+</svg>
