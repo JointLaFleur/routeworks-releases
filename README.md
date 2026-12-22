@@ -1,4 +1,4 @@
-# Routeworks 0.8.1 Beta
+# Routeworks
 
 ![Routeworks — Route editor for OMSI 2. The R-Line Express at Groton, captured in OMSI 2 on Saratoga County.](docs/readme/routeworks.png)
 
@@ -164,5 +164,5 @@ The installed app checks on launch and every six hours. It downloads and verifie
 **On build `a52ac11c0dcd`?** Save your work, close Routeworks and run the [Windows installer](#open-a-map) once to restore automatic updates. Keep your existing settings and maps.
 
 <p align="center">
-  <a href="#routeworks-081-beta">Back to top ↑</a>
+  <a href="#routeworks">Back to top ↑</a>
 </p>
