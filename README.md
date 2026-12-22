@@ -3,7 +3,7 @@
 ![Routeworks — Route editor for OMSI 2. The R-Line Express at Groton, captured in OMSI 2 on Saratoga County.](docs/readme/routeworks.png)
 
 <p align="center">
-  <a href="https://github.com/JointLaFleur/routeworks-releases/releases/download/v0.8.1/Routeworks-0.8.1-beta-win-x64-Setup.exe"><img src="docs/readme/download.svg" height="34" alt="Download the Windows x64 installer from GitHub"></a>
+  <a href="https://github.com/JointLaFleur/routeworks-releases/releases/download/v0.8.2/Routeworks-0.8.2-beta-win-x64-Setup.exe"><img src="docs/readme/download.svg" height="34" alt="Download the Windows x64 installer from GitHub"></a>
   <a href="https://discord.gg/NQqG6PuuUX"><img src="docs/readme/discord.svg" height="34" alt="Get support on the LaFleur OMSI Discord"></a><br>
   <a href="#chrono-trips"><img src="docs/readme/chrono.svg" height="34" alt="Chrono trips"></a>
   <a href="#destination-signs"><img src="docs/readme/hof.svg" height="34" alt="HOF and IBIS"></a>
@@ -28,7 +28,7 @@
 
 Pick a stop on your map and choose a departure. Routeworks opens the line beside the map so you can trace its path through junctions, build vehicle duties and preview the destination sign.
 
-1. **Install Routeworks.** [Download the Windows x64 installer from GitHub](https://github.com/JointLaFleur/routeworks-releases/releases/download/v0.8.1/Routeworks-0.8.1-beta-win-x64-Setup.exe) and run it. Windows may show an unknown publisher warning because Setup is unsigned.
+1. **Install Routeworks.** [Download the Windows x64 installer from GitHub](https://github.com/JointLaFleur/routeworks-releases/releases/download/v0.8.2/Routeworks-0.8.2-beta-win-x64-Setup.exe) and run it. Windows may show an unknown publisher warning because Setup is unsigned.
 2. **Connect OMSI 2.** Click **Select OMSI 2 folder** and choose the folder containing `maps`, `Vehicles` and `Sceneryobjects`. Pick a map in **Map library**.
 3. **Find a familiar stop.** In **Network**, select a stop and set **Preview day and time**. Open a departure to edit the line. **Back to stop** returns you to the board.
 
